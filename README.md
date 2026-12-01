@@ -57,7 +57,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Files
 
 | Path | What it is |
-| --- | --- |
+|---|---|
 | `game/index.html` | Page, HUD and overlays |
 | `game/style.css` | HUD, inventory, build bar and panels |
 | `game/game.js` | The whole game: world, day/night, gathering, building, enemies, sound |
@@ -69,32 +69,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
