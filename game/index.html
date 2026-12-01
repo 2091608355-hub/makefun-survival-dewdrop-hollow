@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dewdrop Hollow — a tiny survival tale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud">
+    <div id="topbar">
+      <div class="title-chip"><span class="leaf">🌿</span> Dewdrop Hollow <span id="dayLabel">Day 1</span></div>
+      <div id="clockChip"><span id="clockIcon">☀️</span><span id="clockText">Morning</span><div id="clockBar"><div id="clockFill"></div></div></div>
+      <div id="scoreChip">Score <b id="score">0</b></div>
+    </div>
+    <div id="bars">
+      <div class="bar-row"><span class="bar-name">❤️ Health</span><div class="bar"><div id="hpFill" class="fill hp"></div></div><span id="hpText" class="bar-num">100</span></div>
+      <div class="bar-row"><span class="bar-name">🍎 Hunger</span><div class="bar"><div id="hungerFill" class="fill hunger"></div></div><span id="hungerText" class="bar-num">100</span></div>
+      <div class="bar-row"><span class="bar-name">✨ Spirit</span><div class="bar"><div id="spiritFill" class="fill spirit"></div></div><span id="spiritText" class="bar-num">3 nights to dawn</span></div>
+    </div>
+    <div id="toast"></div>
+    <div id="inventory"></div>
+    <div id="buildbar"></div>
+    <div id="hint">WASD move &nbsp;·&nbsp; click / Space gather &amp; attack &nbsp;·&nbsp; E eat a berry &nbsp;·&nbsp; 1–4 pick a build, then click the ground &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M sound</div>
+  </div>
+  <div id="overlay"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

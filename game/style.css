@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0c1a14;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff;overflow:hidden}
+#wrap{position:relative;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(1200px 700px at 50% 20%,#173527 0%,#0c1a14 65%)}
+canvas{display:block;width:min(100vw,177.78vh);height:min(100vh,56.25vw);border-radius:14px;box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);background:#79b264;cursor:crosshair}
+#hud{position:absolute;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:14px 18px}
+#topbar{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.title-chip,.scoreChip,#clockChip,#scoreChip{background:rgba(10,26,18,.72);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:700;letter-spacing:.3px;backdrop-filter:blur(4px)}
+#clockChip{display:flex;align-items:center;gap:8px}
+#clockBar{width:110px;height:8px;background:rgba(255,255,255,.2);border-radius:99px;overflow:hidden}
+#clockFill{height:100%;width:10%;background:linear-gradient(90deg,#ffd76a,#ff9d4d);border-radius:99px}
+#bars{position:absolute;top:64px;left:18px;display:flex;flex-direction:column;gap:7px}
+.bar-row{display:flex;align-items:center;gap:8px;background:rgba(10,26,18,.72);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:5px 10px 5px 12px}
+.bar-name{font-size:13px;font-weight:700;width:74px}
+.bar{width:170px;height:12px;background:rgba(0,0,0,.45);border-radius:99px;overflow:hidden}
+.fill{height:100%;border-radius:99px;transition:width .25s}
+.hp{background:linear-gradient(90deg,#ff5d6c,#ff8a7a)}
+.hunger{background:linear-gradient(90deg,#ffb020,#ffd76a)}
+.spirit{background:linear-gradient(90deg,#7dd8ff,#b48cff)}
+.bar-num{font-size:12px;font-weight:700;min-width:92px}
+#toast{position:absolute;top:84px;left:50%;transform:translateX(-50%);background:rgba(20,40,28,.88);border:1px solid rgba(255,255,255,.25);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700;opacity:0;transition:opacity .3s;white-space:nowrap}
+#inventory{position:absolute;left:50%;bottom:112px;transform:translateX(-50%);display:flex;gap:8px}
+.slot{width:64px;height:64px;background:rgba(10,26,18,.78);border:2px solid rgba(255,255,255,.28);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:24px;position:relative}
+.slot small{font-size:11px;font-weight:700;color:#ffe9a8}
+.slot b{position:absolute;top:3px;right:7px;font-size:13px;color:#fff;background:#2a6b3f;border-radius:99px;padding:0 6px}
+.slot .key{position:absolute;top:3px;left:6px;font-size:10px;color:#cfe8d4}
+#buildbar{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:8px;pointer-events:auto}
+.build-btn{background:rgba(10,26,18,.82);border:2px solid rgba(255,255,255,.3);color:#fff;border-radius:12px;padding:6px 10px;font-size:12.5px;font-weight:700;cursor:pointer;text-align:left;line-height:1.3}
+.build-btn:hover{border-color:#ffd76a}
+.build-btn.active{border-color:#ffd76a;background:#3a5a22;box-shadow:0 0 0 2px #ffd76a55}
+.build-btn small{display:block;color:#ffe9a8;font-weight:700}
+.build-btn:disabled{opacity:.45;cursor:not-allowed}
+#hint{position:absolute;bottom:2px;left:50%;transform:translateX(-50%);font-size:11.5px;color:rgba(255,255,255,.75);text-shadow:0 1px 3px #000;white-space:nowrap}
+#overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.panel{pointer-events:auto;background:rgba(9,24,16,.92);border:1px solid rgba(255,215,106,.5);border-radius:20px;padding:28px 34px;max-width:620px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.panel h1{font-size:42px;letter-spacing:.5px;margin-bottom:6px}
+.panel h1 span{color:#ffd76a}
+.panel p{font-size:15px;line-height:1.65;color:#e8f3e6;margin:10px 0}
+.panel .big{font-size:52px}
+.panel button{pointer-events:auto;margin-top:14px;background:#ffb020;color:#241505;border:0;border-radius:999px;padding:13px 30px;font-size:17px;font-weight:800;cursor:pointer}
+.panel button:hover{background:#ffd76a}
+.keys{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.keys span{background:rgba(255,255,255,.12);border-radius:8px;padding:5px 9px;font-size:12.5px}
+@media (max-width:760px){.bar{width:110px}#hint{display:none}.panel h1{font-size:30px}}
