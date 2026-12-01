@@ -1,3 +1,7 @@
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/2091608355-hub/makefun-survival-dewdrop-hollow/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/2091608355-hub/makefun-survival-dewdrop-hollow/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 # Dewdrop Hollow — a tiny survival tale
 
 You are **Pip**, a small amber fox keeping the last warm valley alive.
@@ -53,7 +57,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## Files
 
 | Path | What it is |
-|---|---|
+| --- | --- |
 | `game/index.html` | Page, HUD and overlays |
 | `game/style.css` | HUD, inventory, build bar and panels |
 | `game/game.js` | The whole game: world, day/night, gathering, building, enemies, sound |
@@ -65,3 +69,32 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see `LICENSE`.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
